@@ -27,7 +27,7 @@ document, not forty tables. TODS comes in; CODES comes out.
 [**Competition Factory**](https://github.com/CourtHive/competition-factory) is the shared brain: pure, dependency-free
 business logic for generating and managing competitions of arbitrary complexity. It runs unchanged in the browser, on
 the server and in the ingest pipeline. Published on npm as
-[`tods-competition-factory`](https://www.npmjs.com/package/tods-competition-factory), documented at
+[`competition-factory`](https://www.npmjs.com/package/competition-factory), documented at
 [courthive.github.io/competition-factory](https://courthive.github.io/competition-factory/).
 
 ```mermaid
@@ -76,7 +76,7 @@ The full picture: **[courthive.com/#/architecture](https://courthive.com/#/archi
 
 | Repository | What it is |
 | --- | --- |
-| [competition-factory](https://github.com/CourtHive/competition-factory) | The CODES rules engine (npm: `tods-competition-factory`) |
+| [competition-factory](https://github.com/CourtHive/competition-factory) | The CODES rules engine (npm: `competition-factory`) |
 | [TMX](https://github.com/CourtHive/TMX) | Tournament management client: an offline-capable PWA |
 | [competition-factory-server](https://github.com/CourtHive/competition-factory-server) | NestJS server: the mutation path, storage, real-time updates |
 | [courthive-components](https://github.com/CourtHive/courthive-components) | UI components shared across CourtHive applications |
@@ -113,4 +113,4 @@ tournament platform, then an open standard. The bet is still the same: when the 
 built on it gets better.
 
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/CourtHive/competition-factory)
-![npm](https://img.shields.io/npm/dm/tods-competition-factory)
+![npm](https://img.shields.io/npm/dm/competition-factory)
